@@ -1,0 +1,8 @@
+numpy>=1.26
+jax>=0.4.30
+jax[cuda12]
+jaxlib>=0.4.30
+imageio>=2.34
+glfw>=2.7
+opencv-python>=4.10
+mujoco>=3.2
